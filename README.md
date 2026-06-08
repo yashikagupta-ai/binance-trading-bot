@@ -147,10 +147,10 @@ The log file rotates at **5 MB**, keeping 3 backups. The console only shows WARN
 
 Sample log lines:
 ```
-2025-06-07 11:02:15 | INFO     | bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=MARKET
-2025-06-07 11:02:15 | INFO     | bot.orders | Order placed successfully | orderId=4751829301 status=FILLED executedQty=0.001 avgPrice=69842.30
-2025-06-07 11:14:37 | INFO     | bot.orders | Placing SELL LIMIT order | symbol=ETHUSDT qty=0.01 price=3800.00
-2025-06-07 11:14:37 | INFO     | bot.orders | Order placed successfully | orderId=4751834892 status=NEW executedQty=0 avgPrice=0
+2026-06-08 16:02:15 | INFO     | bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=MARKET
+2026-06-08 16:02:15 | INFO     | bot.orders | Order placed successfully | orderId=4751829301 status=FILLED executedQty=0.001 avgPrice=69842.30
+2026-06-08 16:14:37 | INFO     | bot.orders | Placing SELL LIMIT order | symbol=ETHUSDT qty=0.01 price=3800.00
+2026-06-08 16:14:37 | INFO     | bot.orders | Order placed successfully | orderId=4751834892 status=NEW executedQty=0 avgPrice=0
 ```
 
 ---
